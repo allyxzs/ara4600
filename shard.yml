@@ -1,0 +1,10 @@
+name: ara4600
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Home Robots Planner — Local home robots planner with goals, tasks, deadlines and on-device reminders (ARA 4600, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4600:
+    main: src/main.cr
